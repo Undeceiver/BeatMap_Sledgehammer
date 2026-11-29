@@ -9,7 +9,7 @@
     },
     "colorEvent" : {
       "color" : 0,
-      "brightness" : 1,
+      "brightness" : 0,
       "frequency" : 1,
       "strobeBrightness" : 0.5,
       "strobeFade" : 0,
@@ -20,29 +20,29 @@
       "mode" : 1
     },
     "rotationGroup" : {
-      "rotation" : 135,
+      "rotation" : 90,
       "loop" : 0,
       "direction" : 2,
-      "easing" : 19,
+      "easing" : 0,
       "usePrevious" : 0
     },
     "rotationEvent" : {
-      "rotation" : 135,
+      "rotation" : 90,
       "loop" : 0,
       "direction" : 2,
-      "easing" : 19,
+      "easing" : 0,
       "usePrevious" : 0
     },
     "currentJsonTime" : {
-      "value" : 750.5,
+      "value" : 745.5,
       "gridMeasureSnapping" : 4
     },
     "easingMenu" : {
-      "easing" : 19,
+      "easing" : 0,
       "extension" : 0
     },
     "basicEventPlacement" : {
-      "value" : 8,
+      "value" : 5,
       "floatValue" : 1,
       "laserSpeed" : "3"
     },
@@ -64,7 +64,7 @@
     },
     "translationEvent" : {
       "translation" : 0,
-      "easing" : 19,
+      "easing" : 0,
       "usePrevious" : 0
     },
     "colorType" : {
@@ -72,7 +72,7 @@
     },
     "floatFxGroup" : {
       "value" : 0,
-      "easing" : 19,
+      "easing" : 0,
       "usePrevious" : 0
     },
     "scrollPrecision" : {
@@ -80,7 +80,7 @@
     },
     "floatFxEvent" : {
       "value" : 0,
-      "easing" : 19,
+      "easing" : 0,
       "usePrevious" : 0
     },
     "gameplayPlacement" : {
@@ -93,7 +93,7 @@
     },
     "colorGroup" : {
       "color" : 0,
-      "brightness" : 1,
+      "brightness" : 0,
       "frequency" : 1,
       "strobeBrightness" : 0.5,
       "strobeFade" : 0,
@@ -102,7 +102,7 @@
     },
     "translationGroup" : {
       "translation" : 0,
-      "easing" : 19,
+      "easing" : 0,
       "usePrevious" : 0
     },
     "strobePicker" : {
