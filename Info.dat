@@ -129,6 +129,27 @@
     },
     {
       "characteristic" : "Standard",
+      "difficulty" : "Easy",
+      "beatmapAuthors" : {
+        "mappers" : [
+          "Undeceiver"
+        ],
+        "lighters" : [
+          "TheGeriatricJedi"
+        ]
+      },
+      "environmentNameIdx" : 0,
+      "beatmapColorSchemeIdx" : 0,
+      "noteJumpMovementSpeed" : 12,
+      "noteJumpStartBeatOffset" : -1,
+      "beatmapDataFilename" : "EasyStandard.dat",
+      "lightshowDataFilename" : "Lightshow.dat",
+      "customData" : {
+        "showRotationNoteSpawnLines" : false
+      }
+    },
+    {
+      "characteristic" : "Standard",
       "difficulty" : "Normal",
       "beatmapAuthors" : {
         "mappers" : [

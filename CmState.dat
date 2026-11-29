@@ -23,22 +23,22 @@
       "rotation" : 90,
       "loop" : 0,
       "direction" : 2,
-      "easing" : 0,
+      "easing" : 1,
       "usePrevious" : 0
     },
     "rotationEvent" : {
       "rotation" : 90,
       "loop" : 0,
       "direction" : 2,
-      "easing" : 0,
+      "easing" : 1,
       "usePrevious" : 0
     },
     "currentJsonTime" : {
-      "value" : 749.25,
+      "value" : 753,
       "gridMeasureSnapping" : 4
     },
     "easingMenu" : {
-      "easing" : 0,
+      "easing" : 1,
       "extension" : 0
     },
     "basicEventPlacement" : {
@@ -51,20 +51,20 @@
     },
     "editingCamera" : {
       "position" : [
-        0.004252586,
-        1.6491504,
-        -3.140669
+        0.015583299,
+        1.813006,
+        -0.50311935
       ],
       "rotation" : [
-        -0.0125786755,
-        0.010555579,
-        -0.00013279312,
-        -0.9998652
+        -0.027052147,
+        0.0032281047,
+        -8.7359585E-05,
+        -0.99962884
       ]
     },
     "translationEvent" : {
       "translation" : 0,
-      "easing" : 0,
+      "easing" : 1,
       "usePrevious" : 0
     },
     "colorType" : {
@@ -72,7 +72,7 @@
     },
     "floatFxGroup" : {
       "value" : 0,
-      "easing" : 0,
+      "easing" : 1,
       "usePrevious" : 0
     },
     "scrollPrecision" : {
@@ -80,7 +80,7 @@
     },
     "floatFxEvent" : {
       "value" : 0,
-      "easing" : 0,
+      "easing" : 1,
       "usePrevious" : 0
     },
     "gameplayPlacement" : {
@@ -102,7 +102,7 @@
     },
     "translationGroup" : {
       "translation" : 0,
-      "easing" : 0,
+      "easing" : 1,
       "usePrevious" : 0
     },
     "strobePicker" : {
