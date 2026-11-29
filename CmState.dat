@@ -9,9 +9,9 @@
     },
     "colorEvent" : {
       "color" : 1,
-      "brightness" : 1,
+      "brightness" : 0.5,
       "frequency" : 1,
-      "strobeBrightness" : 1,
+      "strobeBrightness" : 0.5,
       "strobeFade" : 0,
       "easing" : 0,
       "usePrevious" : 0
@@ -20,29 +20,29 @@
       "mode" : 1
     },
     "rotationGroup" : {
-      "rotation" : 90,
+      "rotation" : 135,
       "loop" : 0,
       "direction" : 0,
-      "easing" : 21,
+      "easing" : -1,
       "usePrevious" : 0
     },
     "rotationEvent" : {
-      "rotation" : 90,
+      "rotation" : 135,
       "loop" : 0,
       "direction" : 0,
-      "easing" : 21,
+      "easing" : -1,
       "usePrevious" : 0
     },
     "currentJsonTime" : {
-      "value" : 5.25,
+      "value" : 753,
       "gridMeasureSnapping" : 4
     },
     "easingMenu" : {
-      "easing" : 21,
+      "easing" : -1,
       "extension" : 0
     },
     "basicEventPlacement" : {
-      "value" : 1,
+      "value" : 2,
       "floatValue" : 1,
       "laserSpeed" : "3"
     },
@@ -64,7 +64,7 @@
     },
     "translationEvent" : {
       "translation" : 0,
-      "easing" : 21,
+      "easing" : -1,
       "usePrevious" : 0
     },
     "colorType" : {
@@ -72,7 +72,7 @@
     },
     "floatFxGroup" : {
       "value" : 0,
-      "easing" : 21,
+      "easing" : -1,
       "usePrevious" : 0
     },
     "scrollPrecision" : {
@@ -80,7 +80,7 @@
     },
     "floatFxEvent" : {
       "value" : 0,
-      "easing" : 21,
+      "easing" : -1,
       "usePrevious" : 0
     },
     "gameplayPlacement" : {
@@ -93,16 +93,16 @@
     },
     "colorGroup" : {
       "color" : 1,
-      "brightness" : 1,
+      "brightness" : 0.5,
       "frequency" : 1,
-      "strobeBrightness" : 1,
+      "strobeBrightness" : 0.5,
       "strobeFade" : 0,
       "easing" : 0,
       "usePrevious" : 0
     },
     "translationGroup" : {
       "translation" : 0,
-      "easing" : 21,
+      "easing" : -1,
       "usePrevious" : 0
     },
     "strobePicker" : {
@@ -110,7 +110,7 @@
       "enabled" : false
     },
     "placementMode" : {
-      "mode" : 0
+      "mode" : 5
     },
     "basicEventLightIdPage" : {
       "eventType" : 1,
