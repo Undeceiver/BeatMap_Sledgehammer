@@ -8,8 +8,8 @@
       "selectedColor" : {"r":1,"g":0,"b":0,"a":1}
     },
     "colorEvent" : {
-      "color" : 1,
-      "brightness" : 0.5,
+      "color" : 0,
+      "brightness" : 1,
       "frequency" : 1,
       "strobeBrightness" : 0.5,
       "strobeFade" : 0,
@@ -20,29 +20,29 @@
       "mode" : 1
     },
     "rotationGroup" : {
-      "rotation" : 135,
+      "rotation" : 90,
       "loop" : 0,
-      "direction" : 0,
-      "easing" : -1,
+      "direction" : 2,
+      "easing" : 0,
       "usePrevious" : 0
     },
     "rotationEvent" : {
-      "rotation" : 135,
+      "rotation" : 90,
       "loop" : 0,
-      "direction" : 0,
-      "easing" : -1,
+      "direction" : 2,
+      "easing" : 0,
       "usePrevious" : 0
     },
     "currentJsonTime" : {
-      "value" : 753,
+      "value" : 749.25,
       "gridMeasureSnapping" : 4
     },
     "easingMenu" : {
-      "easing" : -1,
+      "easing" : 0,
       "extension" : 0
     },
     "basicEventPlacement" : {
-      "value" : 2,
+      "value" : 0,
       "floatValue" : 1,
       "laserSpeed" : "3"
     },
@@ -64,15 +64,15 @@
     },
     "translationEvent" : {
       "translation" : 0,
-      "easing" : -1,
+      "easing" : 0,
       "usePrevious" : 0
     },
     "colorType" : {
-      "type" : 1
+      "type" : 0
     },
     "floatFxGroup" : {
       "value" : 0,
-      "easing" : -1,
+      "easing" : 0,
       "usePrevious" : 0
     },
     "scrollPrecision" : {
@@ -80,7 +80,7 @@
     },
     "floatFxEvent" : {
       "value" : 0,
-      "easing" : -1,
+      "easing" : 0,
       "usePrevious" : 0
     },
     "gameplayPlacement" : {
@@ -92,8 +92,8 @@
       "obstacleLaneExtend" : 24
     },
     "colorGroup" : {
-      "color" : 1,
-      "brightness" : 0.5,
+      "color" : 0,
+      "brightness" : 1,
       "frequency" : 1,
       "strobeBrightness" : 0.5,
       "strobeFade" : 0,
@@ -102,7 +102,7 @@
     },
     "translationGroup" : {
       "translation" : 0,
-      "easing" : -1,
+      "easing" : 0,
       "usePrevious" : 0
     },
     "strobePicker" : {

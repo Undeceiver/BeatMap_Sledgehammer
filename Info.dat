@@ -24,6 +24,27 @@
   "difficultyBeatmaps" : [
     {
       "characteristic" : "360Degree",
+      "difficulty" : "Easy",
+      "beatmapAuthors" : {
+        "mappers" : [
+          "Undeceiver"
+        ],
+        "lighters" : [
+          "TheGeriatricJedi"
+        ]
+      },
+      "environmentNameIdx" : 0,
+      "beatmapColorSchemeIdx" : 0,
+      "noteJumpMovementSpeed" : 12,
+      "noteJumpStartBeatOffset" : -1,
+      "beatmapDataFilename" : "Easy360Degree.dat",
+      "lightshowDataFilename" : "Lightshow.dat",
+      "customData" : {
+        "showRotationNoteSpawnLines" : false
+      }
+    },
+    {
+      "characteristic" : "360Degree",
       "difficulty" : "Normal",
       "beatmapAuthors" : {
         "mappers" : [
@@ -104,28 +125,6 @@
       "lightshowDataFilename" : "Lightshow.dat",
       "customData" : {
         "showRotationNoteSpawnLines" : false
-      }
-    },
-    {
-      "characteristic" : "Standard",
-      "difficulty" : "Easy",
-      "beatmapAuthors" : {
-        "mappers" : [
-          "Undeceiver"
-        ],
-        "lighters" : [
-          "TheGeriatricJedi"
-        ]
-      },
-      "environmentNameIdx" : 0,
-      "beatmapColorSchemeIdx" : 0,
-      "noteJumpMovementSpeed" : 14,
-      "noteJumpStartBeatOffset" : -1.5,
-      "beatmapDataFilename" : "EasyStandard.dat",
-      "lightshowDataFilename" : "Lightshow.dat",
-      "customData" : {
-        "showRotationNoteSpawnLines" : false,
-        "difficultyLabel" : "360 Normal"
       }
     },
     {

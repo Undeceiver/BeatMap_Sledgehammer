@@ -1,6 +1,6 @@
 {
   "name" : "ChroMapper",
-  "characteristic" : "Standard",
+  "characteristic" : "360Degree",
   "difficulty" : "Easy",
   "color" : "00FFFF",
   "bookmarks" : [
